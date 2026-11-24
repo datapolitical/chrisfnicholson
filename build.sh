@@ -12,7 +12,6 @@ mkdir -p gh-pages/assets/generated
 cp -R _assets/generated/* gh-pages/assets/generated
 
 python3 parserss.py
-python3 -m papexp
 python3 -m mndexp
 mv recent_food.yml _data/recent_food.yml
 mv steps.yml _data/steps.yml
