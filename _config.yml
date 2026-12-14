@@ -41,6 +41,7 @@ navigation:
   - { title: Recipes, icon: utensils, url: "/recipes" }
   - { title: Crosswords, icon: crossword, url: "/crosswords" }
   - { title: Cocktails, icon: glass-martini-alt, url: "/drinks" }
+  - { title: Map, icon: map, url: "https://map.chrisfnicholson.com/" }
 #  - {title: Grady, icon: dragon, url: "grady.html"}
 
 plugins:
